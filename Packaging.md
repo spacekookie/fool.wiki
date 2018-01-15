@@ -12,8 +12,8 @@ Following is list of pre-made packages for `fool`
 
 ## Arch Linux
 
-```
-$ pacaur -S fool
-```
+Via the [AUR](https://aur.archlinux.org/packages/fool) you can just type
 
-- [AUR](https://aur.archlinux.org/packages/fool) 
+```
+$ pacaur -S fool  # Or an AUR helper of your choice
+```
